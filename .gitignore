@@ -1,0 +1,6 @@
+# Keep knowledge and logs, ignore raw transcripts
+~/.claude/projects/
+*.jsonl
+.env
+.DS_Store
+node_modules/
